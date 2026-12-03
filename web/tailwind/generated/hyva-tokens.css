@@ -4,8 +4,8 @@
  */
 
 @theme {
-	--color-primary: oklch(60% 0.25 25);
-	--color-secondary: oklch(53% 0.15 150);
+	--color-primary: oklch(42% 0.1 150);
+	--color-secondary: oklch(80% 0.06 80);
 	--color-on-primary: #fff;
 	--color-on-secondary: #fff;
 
